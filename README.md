@@ -7,5 +7,10 @@ Login
 
 <img width="686" height="484" alt="Screenshot_1" src="https://github.com/user-attachments/assets/74c1cd1c-f004-408a-8938-823f584c5da3" />
 
+Dashboard
+
+<img width="671" height="449" alt="Screenshot_3" src="https://github.com/user-attachments/assets/8b5a5031-5143-472f-9e2f-30269d305721" />
+
+
 
 
